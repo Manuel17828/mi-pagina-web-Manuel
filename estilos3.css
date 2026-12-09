@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+header {
+    background-color: black;
+    color: red;
+    text-align: center;
+}
+
+h1 {
+    font-size: 45px;
+    color: red;
+}
+
+h2 {
+    font-size: 36px;
+    color: red;
+}
+
+h3 {
+    font-size: 30px;
+    color: red;
+}
+
+p {
+    color: white;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+/* Centrar todos los textos */
+p {
+    text-align: center;
+}
+
+/* Centrar todos los títulos */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* Centrar las imágenes */
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Centrar los textos */
+p {
+    text-align: center;
+}
+
+/* Centrar las imágenes */
+img {
+    display: inline-block;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    vertical-align: middle;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+}
+
+.galeria img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+.galeria p {
+    text-align: center;
+}
+
+h1 {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.contenedor-tablas {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.bloque-tabla h2 {
+    color: red;
+}
+
+.bloque-tabla table {
+    background-color: white !important;
+    color: black !important;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.bloque-tabla th,
+.bloque-tabla td {
+    background-color: white !important;
+    color: black !important;
+    border: 1px solid black;
+    padding: 12px;
+}
